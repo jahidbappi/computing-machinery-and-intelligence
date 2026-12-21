@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "These are reading notes. Please cite the original paper below."
+title: "Reading notes: Computing Machinery and Intelligence (Turing, 1950)"
+type: dataset
+authors:
+  - family-names: Islam
+    given-names: Md. Jahidul
+repository-code: "https://github.com/jahidbappi/computing-machinery-and-intelligence"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Computing Machinery and Intelligence"
+  authors:
+    - family-names: Turing
+      given-names: Alan Mathison
+  journal: "Mind"
+  publisher:
+    name: "Oxford University Press"
+  volume: "LIX"
+  issue: "236"
+  start: 433
+  end: 460
+  year: 1950
+  month: 10
+  doi: "10.1093/mind/LIX.236.433"
+  url: "https://academic.oup.com/mind/article/LIX/236/433/986238"

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14171f"/>
+      <stop offset="1" stop-color="#232838"/>
+    </linearGradient>
+    <pattern id="tape" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="52" height="52" rx="4" fill="none" stroke="#e8c27a" stroke-opacity="0.18" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect x="0" y="318" width="1200" height="56" fill="url(#tape)"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#e8c27a" fill-opacity="0.55" font-size="26" text-anchor="middle">
+    <text x="28" y="355">1</text><text x="84" y="355">0</text><text x="140" y="355">1</text><text x="196" y="355">1</text>
+    <text x="252" y="355">0</text><text x="308" y="355">1</text><text x="364" y="355">0</text><text x="420" y="355">0</text>
+    <text x="476" y="355">1</text><text x="532" y="355">1</text><text x="588" y="355">0</text><text x="644" y="355">1</text>
+    <text x="700" y="355">0</text><text x="756" y="355">1</text><text x="812" y="355">1</text><text x="868" y="355">0</text>
+    <text x="924" y="355">0</text><text x="980" y="355">1</text><text x="1036" y="355">0</text><text x="1092" y="355">1</text>
+    <text x="1148" y="355">1</text>
+  </g>
+  <path d="M588 300 l12 14 l12 -14 z" fill="#e8c27a"/>
+  <text x="600" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="6" fill="#9aa3b5">MIND · VOL. LIX · NO. 236 · OCTOBER 1950</text>
+  <text x="600" y="172" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#f3efe6">Computing Machinery</text>
+  <text x="600" y="236" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#f3efe6">and Intelligence</text>
+  <text x="600" y="284" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#e8c27a">A. M. Turing</text>
+</svg>
